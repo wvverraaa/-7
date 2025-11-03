@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.zagolovok {
+    position: relative;
+    top: 0;
+    width: 100%;
+    height: 90px;
+    background-color: rgb(232, 184, 215);
+    border-bottom: 2px solid black;
+}
+
+.name-zagolovka {
+    position: relative;
+    top: 15px;
+    left: 20px;
+    font-size: 40px;
+    font-weight: bold;
+}
+.menu {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    margin-left: 15px;
+    color: #0f8387;
+    font-weight: bold;
+    font-size: 30px;
+}
+.absol-block1 {
+    position: absolute;
+    top: 50px;
+    right: 20px;
+    width: 150px;
+    padding: 10px;
+    background-color: #ffe4e9;
+    border: 1px solid #ff69b4;
+}
+
+.absol-block2 {
+    position: absolute;
+    bottom: 50px;
+    left: 20px;
+    width: 140px;
+    padding: 10px;
+    background-color: #e6f7ff;
+    border: 1px solid #87ceeb;
+}
+
+.fix1 {
+    position: fixed;
+    bottom: 60px;
+    right: 90px;
+    padding: 8px 12px;
+    background-color: #ff69b4;
+    color: white;
+}
+
+.fix2 {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    padding: 8px 12px;
+    background-color: #cd323a;
+    color: white;
+}
+.z-1 {
+    width: 200px;
+    height: 150px;
+    background-color: rgb(149, 225, 204);
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    z-index: 1;
+    }
+
+.z-2 {
+    width: 200px;
+    height: 150px;
+    background-color: rgb(96, 146, 203);
+    color: white;
+    position: absolute;
+    top: 130px;
+    left: 130px;
+    z-index: 2;
+}
+.fix3 {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background-color: #a14848;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    z-index: 1000;
+}
+.podval {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding-bottom: 100px;
+}
